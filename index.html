@@ -549,6 +549,11 @@
   /* banner: foto entera, sin recortar */
   .cover--top,.cover--top[class]{aspect-ratio:1200/505 !important;}
   .cover--top img{object-fit:contain;}
+
+  /* banner más estrecho */
+  .cover--top,.cover--top[class]{aspect-ratio:3.6/1 !important;}
+  .cover--top img{object-fit:cover !important; object-position:44% 42% !important;}
+  @media (max-width:600px){.cover--top,.cover--top[class]{aspect-ratio:2.4/1 !important;}}
 </style>
 </head>
 <body>
