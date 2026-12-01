@@ -540,16 +540,6 @@
   .stop--dark .video__play{background:var(--c) !important;}
   .stop--dark .video__play svg{fill:var(--ground) !important;}
 
-  /* prueba: fotos con look de película 16 mm (se activa con ?film=1) */
-  .film figure,.film .swap,.film .mandarina-wrap{position:relative;}
-  .film figure img,.film .swap img,.film .cover img{filter:contrast(1.1) saturate(.82) sepia(.14) brightness(.97);}
-  .film figure::after,.film .swap::after{content:""; position:absolute; inset:0; pointer-events:none; border-radius:inherit; z-index:2;
-    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.2 -.1'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), radial-gradient(ellipse at center, transparent 55%, rgba(20,10,0,.32) 100%);
-    background-size:160px 160px, 100% 100%; mix-blend-mode:overlay; opacity:.55; animation:grain .5s steps(3) infinite;}
-  .film figure:has(figcaption)::after{bottom:auto; height:calc(100% - 2.6em);}
-  .film .point__fig::after{height:auto; aspect-ratio:4/5;}
-  @keyframes grain{0%{background-position:0 0,0 0}33%{background-position:-40px 20px,0 0}66%{background-position:30px -30px,0 0}100%{background-position:0 0,0 0}}
-  @media (prefers-reduced-motion:reduce){.film figure::after,.film .swap::after{animation:none;}}
 </style>
 </head>
 <body>
@@ -793,7 +783,6 @@
 </footer>
 
 <script>
-  if(new URLSearchParams(location.search).has('film')) document.documentElement.classList.add('film');
   const obs = new IntersectionObserver((entries)=>{
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); } });
   }, {threshold:0.15});
