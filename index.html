@@ -545,6 +545,10 @@
   .cover--top{margin:var(--g) var(--g) 0 !important; max-width:none !important; aspect-ratio:16/9;}
   @media (min-width:810px){.cover--top{aspect-ratio:21/8;}}
   .hero{min-height:auto !important; padding-top:48px !important;}
+
+  /* banner: foto entera, sin recortar */
+  .cover--top,.cover--top[class]{aspect-ratio:1200/505 !important;}
+  .cover--top img{object-fit:contain;}
 </style>
 </head>
 <body>
