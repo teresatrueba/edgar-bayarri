@@ -515,6 +515,16 @@
   .point__fig img{aspect-ratio:4/5; object-fit:cover;}
 
   .point__fig figcaption{min-height:2.8em;}
+
+  /* Parada 01 · El disco en panel azul oscuro */
+  .stop--dark{background:#0b1450; color:var(--ground); border-radius:var(--r); padding:24px var(--g) 28px; margin-top:44px;}
+  @media (min-width:810px){.stop--dark{padding:32px;}}
+  .stop--dark .stop__tag{color:var(--ground);}
+  .stop--dark .video__cap{color:var(--ground) !important; opacity:.7;}
+  .stop--dark .linkpill{color:var(--ground); border-color:var(--ground);}
+  .stop--dark .linkpill:hover{background:var(--ground); color:#0b1450;}
+  .stop--dark .video__play{background:var(--ground);}
+  .stop--dark .video__play svg{fill:#0b1450;}
 </style>
 </head>
 <body>
@@ -692,7 +702,7 @@
       <div class="stat"><b>1 crowdfunding</b><span>recompensas narrativas, no solo merchandising</span></div>
       <div class="stat"><b>0€ de partida</b><span>el disco se financió contándolo, no al revés</span></div>
     </div>
-    <div class="stop">
+    <div class="stop stop--dark">
       <div class="stop__head"><span class="stop__tag">Parada 01</span><h3>El disco</h3></div>
       <a class="video video--poster" href="https://www.youtube.com/watch?v=_ZN5YVKmuW8" target="_blank" rel="noopener" data-id="_ZN5YVKmuW8" aria-label="Reproducir El Viaje – Nenito x Klevo, álbum visual completo">
       <img src="https://i.ytimg.com/vi/_ZN5YVKmuW8/maxresdefault.jpg" alt="" loading="lazy">
